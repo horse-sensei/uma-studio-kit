@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.0]
+
+- Version aligned with the story step (no skill changes).
+
 ## [0.3.0]
 
 - Add `make-animatic`: rough moving storyboard per cut for uma board.

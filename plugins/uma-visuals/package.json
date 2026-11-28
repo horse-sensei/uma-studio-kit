@@ -1,6 +1,6 @@
 {
   "name": "uma-visuals",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Visualization skills for horsesenseitv episodes: Manim and Remotion scenes, diagrams, and choosing the right tool per scene.",
   "type": "module",
   "license": "MIT",

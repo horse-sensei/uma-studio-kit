@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.0]
+
+- Version aligned with the story step (no skill changes).
+
 ## [0.3.0]
 
 - `game-loop-sim` records in vertical 1080×1920.

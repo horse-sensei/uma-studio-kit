@@ -8,7 +8,7 @@ YouTube 채널 **horsesenseitv**의 교육 자료와 영상 제작을 돕는 에
 
 | 플러그인 | 영역 | 스킬 |
 |---|---|---|
-| [`uma-script`](plugins/uma-script) | 기획, 콘티, 내레이션 | `find-analogy`, `plan-episode`, `draw-storyboard`, `write-narration` |
+| [`uma-script`](plugins/uma-script) | 기획, 콘티, 내레이션 | `find-analogy`, `plan-episode`, `shape-story`, `draw-storyboard`, `write-narration` |
 | [`uma-visuals`](plugins/uma-visuals) | 시각화: 애니매틱, Manim, Remotion, 장면마다 도구 선택 | `make-animatic`, `manim-scene`, `remotion-scene` |
 | [`uma-lab`](plugins/uma-lab) | 실습: 재현 가능한 데모 환경 (Docker 네트워크, 패킷 캡처, 게임 시뮬레이션) | `packet-capture`, `game-loop-sim` |
 
@@ -66,6 +66,7 @@ Remotion 사용법은 [remotion-dev](https://github.com/remotion-dev)가 배포�
 | 순서 | 공정 | 스킬 |
 |---|---|---|
 | 0 | 기획 (`episode.yaml`) | `find-analogy`, `plan-episode` |
+| 0.5 | 이야기 설계 (주인공, 질문, 구조, 비트) | `shape-story` |
 | 1~2 | 콘티, 레이아웃 (컷 파일) | `draw-storyboard` |
 | 2 | 애니매틱 (움직이는 시안으로 흐름 확인) | `make-animatic` |
 | 3 | 내레이션 | `write-narration` |

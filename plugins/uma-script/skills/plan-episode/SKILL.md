@@ -5,7 +5,7 @@ description: "Plan a horsesenseitv episode before any storyboard: one-sentence t
 
 # plan-episode
 
-에피소드 제작 공정의 첫 단계(기획)다. 결과물은 `episode.yaml` 하나이고, 컷이나 대사는 쓰지 않는다. 다음 단계는 `draw-storyboard`(콘티)이고, 내레이션은 콘티가 나온 뒤 `write-narration`이 쓴다.
+에피소드 제작 공정의 첫 단계(기획)다. 결과물은 `episode.yaml` 하나이고, 컷이나 대사는 쓰지 않는다. 다음 단계는 `shape-story`(이야기 설계: 주인공, 질문, 구조, 비트)이고, 그다음 `draw-storyboard`(콘티), 내레이션은 콘티가 나온 뒤 `write-narration`이 쓴다.
 
 ## 영상 규격
 
@@ -20,7 +20,7 @@ description: "Plan a horsesenseitv episode before any storyboard: one-sentence t
 1. **사용자에게 묻는다** (없는 것만): 주제, 대상 시청자, 목표 길이(기본 60초, 최대 90초), 꼭 넣고 싶은 데모나 장면.
 2. **한 문장 요약(`summary`)을 정한다.** 시청자가 영상을 보고 나서 친구에게 말할 수 있는 문장이다. 정의가 아니라 메커니즘을 담는다. 이것이 정해지기 전에는 다음으로 가지 않는다.
 3. **핵심 비유를 정한다.** 필요하면 `find-analogy`를 쓴다. 비유가 깨지는 지점도 함께 기억해 둔다.
-4. **섹션을 나눈다.** 1분 안에 들어가야 하므로 개념은 **하나**만 다룬다. 기본 틀(괄호는 대략의 길이):
+4. **섹션(비트)의 초안을 잡는다.** 1분 안에 들어가야 하므로 개념은 **하나**만 다룬다. 비트 구조는 다음 단계 `shape-story`가 확정한다. 여기서는 아래 틀로 초안만 둔다(괄호는 대략의 길이):
    - `hook` 훅 (약 10초): 시청자가 겪어 본 현상이나 질문. 정의로 시작하지 않는다. 첫 3초 안에 궁금하게 만든다.
    - `problem` 문제 (약 15초): 순진한 방법과 그게 깨지는 모습
    - `fix` 해결 (약 20초): 비유 → 실제 메커니즘
