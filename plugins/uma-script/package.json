@@ -1,0 +1,29 @@
+{
+  "name": "uma-script",
+  "version": "0.1.0",
+  "description": "Planning and explanation skills for horsesenseitv episodes: pick topics, find analogies, structure episodes and write scripts.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "plugin.json",
+    ".claude-plugin",
+    ".cursor-plugin",
+    "skills",
+    "extensions",
+    "mcp.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

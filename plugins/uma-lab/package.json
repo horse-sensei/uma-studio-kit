@@ -1,0 +1,29 @@
+{
+  "name": "uma-lab",
+  "version": "0.1.0",
+  "description": "Hands-on lab skills for horsesenseitv episodes: reproducible demo environments such as Docker networks, packet capture, isolated security labs and game simulations.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "plugin.json",
+    ".claude-plugin",
+    ".cursor-plugin",
+    "skills",
+    "extensions",
+    "mcp.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "uma-studio-kit",
+  "owner": {
+    "name": "horse-sensei",
+    "url": "https://github.com/horse-sensei"
+  },
+  "metadata": {
+    "description": "Agent plugins for making horsesenseitv videos: episode planning and scripts, Manim and Remotion visuals, and reproducible hands-on labs."
+  },
+  "plugins": [
+    {
+      "name": "uma-script",
+      "source": "./plugins/uma-script",
+      "description": "Planning and explanation skills for horsesenseitv episodes: pick topics, find analogies, structure episodes and write scripts."
+    },
+    {
+      "name": "uma-visuals",
+      "source": "./plugins/uma-visuals",
+      "description": "Visualization skills for horsesenseitv episodes: Manim and Remotion scenes, diagrams, and choosing the right tool per scene."
+    },
+    {
+      "name": "uma-lab",
+      "source": "./plugins/uma-lab",
+      "description": "Hands-on lab skills for horsesenseitv episodes: reproducible demo environments such as Docker networks, packet capture, isolated security labs and game simulations."
+    }
+  ]
+}

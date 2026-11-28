@@ -1,0 +1,29 @@
+{
+  "name": "uma-visuals",
+  "version": "0.1.0",
+  "description": "Visualization skills for horsesenseitv episodes: Manim and Remotion scenes, diagrams, and choosing the right tool per scene.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "plugin.json",
+    ".claude-plugin",
+    ".cursor-plugin",
+    "skills",
+    "extensions",
+    "mcp.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}

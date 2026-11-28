@@ -1,0 +1,44 @@
+{
+  "name": "uma-studio-kit",
+  "interface": {
+    "displayName": "Uma Studio Kit"
+  },
+  "plugins": [
+    {
+      "name": "uma-script",
+      "source": {
+        "source": "local",
+        "path": "./plugins/uma-script"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "uma-visuals",
+      "source": {
+        "source": "local",
+        "path": "./plugins/uma-visuals"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "uma-lab",
+      "source": {
+        "source": "local",
+        "path": "./plugins/uma-lab"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
