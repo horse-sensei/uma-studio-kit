@@ -46,7 +46,7 @@ latex --version            # MathTex를 쓸 때만
 
 - 장면 하나는 클래스 하나, 길이는 대략 10~40초. 긴 설명은 여러 장면으로 나눈다.
 - 파일 위치: 에피소드 저장소 `uma-episodes`의 `episodes/<에피소드-슬러그>/manim/c010_<이름>.py`
-- 미리보기: `manim -pql file.py SceneName`, 최종: `manim -qh file.py SceneName` (1080p60). 필요하면 `--format=mov -t`로 투명 배경.
+- 채널 규격은 세로 1080×1920, 30fps다. `manim -r 1080,1920 --fps 30 file.py SceneName`(미리보기는 `-ql -r 540,960`). 화면 아래 약 400px는 Shorts UI에 가려지므로 비워 둔다. 필요하면 `--format=mov -t`로 투명 배경.
 - 컷 하나에 Scene 클래스 하나를 기본으로 하고, 클래스 이름은 `C010SomeTitle`처럼 컷 번호로 시작한다. docstring에 컷의 내레이션을 적는다.
 - 색은 상수로 모아 둔다. 채널 스타일 규칙이 정해지기 전까지는 Manim 기본 팔레트를 쓰되 의미별로 일관되게(입력=BLUE, 갱신=GREEN, 렌더=YELLOW 등).
 - `self.wait()`로 대사가 들어갈 여유를 둔다.

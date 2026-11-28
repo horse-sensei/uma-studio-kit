@@ -1,7 +1,7 @@
 {
   "name": "uma-visuals",
   "displayName": "Uma Visuals",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Visualization skills for horsesenseitv episodes: Manim and Remotion scenes, diagrams, and choosing the right tool per scene.",
   "author": {
     "name": "horse-sensei"

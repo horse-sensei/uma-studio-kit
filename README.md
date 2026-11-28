@@ -9,7 +9,7 @@ YouTube 채널 **horsesenseitv**의 교육 자료와 영상 제작을 돕는 에
 | 플러그인 | 영역 | 스킬 |
 |---|---|---|
 | [`uma-script`](plugins/uma-script) | 기획, 콘티, 내레이션 | `find-analogy`, `plan-episode`, `draw-storyboard`, `write-narration` |
-| [`uma-visuals`](plugins/uma-visuals) | 시각화: Manim, Remotion, 다이어그램, 장면마다 도구 선택 | `manim-scene`, `remotion-scene` |
+| [`uma-visuals`](plugins/uma-visuals) | 시각화: 애니매틱, Manim, Remotion, 장면마다 도구 선택 | `make-animatic`, `manim-scene`, `remotion-scene` |
 | [`uma-lab`](plugins/uma-lab) | 실습: 재현 가능한 데모 환경 (Docker 네트워크, 패킷 캡처, 게임 시뮬레이션) | `packet-capture`, `game-loop-sim` |
 
 ## 설치
@@ -55,6 +55,10 @@ Remotion 사용법은 [remotion-dev](https://github.com/remotion-dev)가 배포�
 
 각 스킬 앞부분에 설치를 확인하는 절차가 있습니다.
 
+## 영상 규격
+
+모든 에피소드는 세로 1분짜리입니다: 9:16(1080×1920), 목표 약 60초, 최대 90초.
+
 ## 제작 공정
 
 애니메이션 제작 공정을 설명 영상에 맞게 옮겼습니다. 콘티가 먼저이고, 내레이션은 콘티를 보고 씁니다.
@@ -63,6 +67,7 @@ Remotion 사용법은 [remotion-dev](https://github.com/remotion-dev)가 배포�
 |---|---|---|
 | 0 | 기획 (`episode.yaml`) | `find-analogy`, `plan-episode` |
 | 1~2 | 콘티, 레이아웃 (컷 파일) | `draw-storyboard` |
+| 2 | 애니매틱 (움직이는 시안으로 흐름 확인) | `make-animatic` |
 | 3 | 내레이션 | `write-narration` |
 | 4 | 녹음 | 사람 |
 | 5~6 | 원화, 렌더 | `manim-scene`, `remotion-scene`, `game-loop-sim`, `packet-capture` |

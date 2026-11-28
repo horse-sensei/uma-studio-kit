@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.0]
+
+- `game-loop-sim` records in vertical 1080×1920.
+
 ## [0.2.0]
 
 - `game-loop-sim` and `packet-capture` link to cut files (`tool: sim`, `tool: capture`).

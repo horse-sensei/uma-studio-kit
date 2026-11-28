@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.0]
+
+- Add `make-animatic`: rough moving storyboard per cut for uma board.
+- `manim-scene` and `remotion-scene` use the vertical 1080×1920 format.
+
 ## [0.2.0]
 
 - `manim-scene` and `remotion-scene` read cut files in uma-episodes and update `status.key` and `status.render`.

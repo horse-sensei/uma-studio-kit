@@ -1,7 +1,7 @@
 {
   "name": "uma-lab",
   "displayName": "Uma Lab",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Hands-on lab skills for horsesenseitv episodes: reproducible demo environments such as Docker networks, packet capture, isolated security labs and game simulations.",
   "author": {
     "name": "horse-sensei"

@@ -53,7 +53,7 @@ npx remotion --version 2>/dev/null || echo "Remotion 프로젝트 없음"
 | `FrameTimeline` | 게임 루프의 input/update/render 단계 막대 | `ticks`, `fps`, `updateHz` |
 
 - 모든 애니메이션은 `useCurrentFrame()`과 `interpolate`/`spring`으로 만든다. CSS transition이나 `setTimeout`은 렌더링에서 재현되지 않으므로 쓰지 않는다.
-- 시간은 초 단위 상수로 적고 `fps`를 곱해 프레임으로 바꾼다. 기본 1920×1080, 30fps 또는 60fps.
+- 시간은 초 단위 상수로 적고 `fps`를 곱해 프레임으로 바꾼다. 기본 세로 1080×1920, 30fps(채널 규격: 세로 1분짜리). 화면 아래 약 400px와 오른쪽 가장자리는 Shorts UI에 가려진다.
 - 색과 글꼴은 `src/uma/theme.ts` 한 곳에 둔다.
 
 ## 게임 루프 예시
