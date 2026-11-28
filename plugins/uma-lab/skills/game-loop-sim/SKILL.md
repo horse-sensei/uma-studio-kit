@@ -15,6 +15,10 @@ description: "Build a self-contained browser canvas simulation that demonstrates
 python3 -m http.server 8000   # 또는 npx serve
 ```
 
+## 컷 파일과 연결
+
+이 데모는 `uma-episodes`의 컷(`tool: sim`)을 위해 만든다. 해당 컷 파일(`episodes/<슬러그>/cuts/c###.md`)의 `## 화면`과 `## 레이아웃`을 기준으로 무엇을 녹화할지 정하고, 작업을 시작하면 `status.key`를 `wip`, 녹화까지 끝나면 `review`로 바꾼다. 녹화 파일은 `episodes/<슬러그>/renders/c###.mp4`에 둔다.
+
 ## 만들 때 지킬 것
 
 - 위치: 에피소드 저장소 `uma-episodes`의 `episodes/<에피소드-슬러그>/labs/<데모-이름>/index.html` (예: `episodes/game-loop/labs/timestep/index.html`). 외부 CDN 의존 없이 파일 하나.

@@ -8,7 +8,7 @@ YouTube 채널 **horsesenseitv**의 교육 자료와 영상 제작을 돕는 에
 
 | 플러그인 | 영역 | 스킬 |
 |---|---|---|
-| [`uma-script`](plugins/uma-script) | 기획과 설명: 주제, 비유, 에피소드 구성, 대본 | `find-analogy`, `write-episode` |
+| [`uma-script`](plugins/uma-script) | 기획, 콘티, 내레이션 | `find-analogy`, `plan-episode`, `draw-storyboard`, `write-narration` |
 | [`uma-visuals`](plugins/uma-visuals) | 시각화: Manim, Remotion, 다이어그램, 장면마다 도구 선택 | `manim-scene`, `remotion-scene` |
 | [`uma-lab`](plugins/uma-lab) | 실습: 재현 가능한 데모 환경 (Docker 네트워크, 패킷 캡처, 게임 시뮬레이션) | `packet-capture`, `game-loop-sim` |
 
@@ -55,6 +55,20 @@ Remotion 사용법은 [remotion-dev](https://github.com/remotion-dev)가 배포�
 
 각 스킬 앞부분에 설치를 확인하는 절차가 있습니다.
 
+## 제작 공정
+
+애니메이션 제작 공정을 설명 영상에 맞게 옮겼습니다. 콘티가 먼저이고, 내레이션은 콘티를 보고 씁니다.
+
+| 순서 | 공정 | 스킬 |
+|---|---|---|
+| 0 | 기획 (`episode.yaml`) | `find-analogy`, `plan-episode` |
+| 1~2 | 콘티, 레이아웃 (컷 파일) | `draw-storyboard` |
+| 3 | 내레이션 | `write-narration` |
+| 4 | 녹음 | 사람 |
+| 5~6 | 원화, 렌더 | `manim-scene`, `remotion-scene`, `game-loop-sim`, `packet-capture` |
+
+컷 파일 형식은 `uma-episodes/docs/cut-format.md`가 기준입니다.
+
 ## 에피소드 저장소와의 관계
 
 이 저장소에는 **스킬만** 둡니다. 대본, Manim과 Remotion 장면, 실습 코드 같은 에피소드 결과물은 별도 저장소 `uma-episodes`에 둡니다.
@@ -63,8 +77,10 @@ Remotion 사용법은 [remotion-dev](https://github.com/remotion-dev)가 배포�
 uma-episodes/
 ├── remotion/                  # 모든 에피소드가 함께 쓰는 Remotion 프로젝트
 │   └── src/{uma,episodes/<슬러그>}/
+├── apps/board/                # 스튜디오 프로그램: 제작진행표, 컷 상세, 콘티 보기
 └── episodes/<슬러그>/
-    ├── script.md
+    ├── episode.yaml
+    ├── cuts/c010.md …
     ├── manim/
     └── labs/
 ```

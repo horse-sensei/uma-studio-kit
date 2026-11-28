@@ -20,6 +20,17 @@ npx remotion --version 2>/dev/null || echo "Remotion 프로젝트 없음"
 
 프로젝트가 없으면 `npx create-video@latest`로 만들지 사용자에게 먼저 묻는다. Remotion 프로젝트는 에피소드 저장소 `uma-episodes`의 루트 `remotion/` 하나를 모든 에피소드가 같이 쓰고, 에피소드별 컴포지션은 `remotion/src/episodes/<에피소드-슬러그>/`에 둔다.
 
+## 컷 파일과 연결
+
+에피소드는 `uma-episodes` 저장소에서 컷 단위로 관리한다(`docs/cut-format.md`). 컷 하나를 구현할 때:
+
+1. `episodes/<슬러그>/cuts/c###.md`를 읽는다. `## 화면`, `## 레이아웃`, `## 내레이션`이 구현의 기준이다. 콘티와 다르게 만들어야 하면 먼저 사용자에게 묻는다.
+2. `seconds.actual`이 있으면 그 길이에, 없으면 `seconds.estimate`에 맞춘다.
+3. 구현을 시작하면 `status.key`를 `wip`, 끝나면 `review`로 바꾼다. 렌더 결과를 `episodes/<슬러그>/renders/c###.mp4`에 두고 `status.render`를 `done`으로 바꾼다.
+4. 다른 섹션과 다른 공정 상태는 건드리지 않는다.
+
+컴포지션 id는 `<슬러그>-c010`처럼 정한다. 스튜디오 프로그램이 이 id로 미리보기를 찾는다.
+
 ## Remotion을 쓰는 장면
 
 - 네트워크와 프로토콜 흐름: 패킷이 노드 사이를 오가는 장면

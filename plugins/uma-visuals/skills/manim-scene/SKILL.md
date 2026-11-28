@@ -33,12 +33,21 @@ latex --version            # MathTex를 쓸 때만
 
 설치가 안 되어 있으면 사용자에게 알리고 설치 명령을 제안한다. 사용자 동의 없이 전역 설치하지 않는다.
 
+## 컷 파일과 연결
+
+에피소드는 `uma-episodes` 저장소에서 컷 단위로 관리한다(`docs/cut-format.md`). 컷 하나를 구현할 때:
+
+1. `episodes/<슬러그>/cuts/c###.md`를 읽는다. `## 화면`, `## 레이아웃`, `## 내레이션`이 구현의 기준이다. 콘티와 다르게 만들어야 하면 먼저 사용자에게 묻는다.
+2. `seconds.actual`이 있으면 그 길이에, 없으면 `seconds.estimate`에 맞춘다.
+3. 구현을 시작하면 `status.key`를 `wip`, 끝나면 `review`로 바꾼다. 렌더 결과를 `episodes/<슬러그>/renders/c###.mp4`에 두고 `status.render`를 `done`으로 바꾼다.
+4. 다른 섹션과 다른 공정 상태는 건드리지 않는다.
+
 ## 작성 규칙
 
 - 장면 하나는 클래스 하나, 길이는 대략 10~40초. 긴 설명은 여러 장면으로 나눈다.
-- 파일 위치: 에피소드 저장소 `uma-episodes`의 `episodes/<에피소드-슬러그>/manim/<장면>.py`
+- 파일 위치: 에피소드 저장소 `uma-episodes`의 `episodes/<에피소드-슬러그>/manim/c010_<이름>.py`
 - 미리보기: `manim -pql file.py SceneName`, 최종: `manim -qh file.py SceneName` (1080p60). 필요하면 `--format=mov -t`로 투명 배경.
-- 대본(`write-episode`)의 `화면:` 줄과 장면을 1:1로 대응시키고, 클래스 docstring에 해당 대사를 적는다.
+- 컷 하나에 Scene 클래스 하나를 기본으로 하고, 클래스 이름은 `C010SomeTitle`처럼 컷 번호로 시작한다. docstring에 컷의 내레이션을 적는다.
 - 색은 상수로 모아 둔다. 채널 스타일 규칙이 정해지기 전까지는 Manim 기본 팔레트를 쓰되 의미별로 일관되게(입력=BLUE, 갱신=GREEN, 렌더=YELLOW 등).
 - `self.wait()`로 대사가 들어갈 여유를 둔다.
 

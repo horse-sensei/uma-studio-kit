@@ -1,0 +1,84 @@
+---
+name: draw-storyboard
+description: "Break a planned horsesenseitv episode into cuts and write the storyboard and layout for each cut as cut files (cuts/c010.md) in the uma-episodes repo, before any narration is written. Use when the user asks for a storyboard, conte, cut list, shot breakdown, or says 콘티, 스토리보드, 컷 나눠줘, 레이아웃."
+---
+
+# draw-storyboard
+
+에피소드 제작 공정의 콘티(storyboard)와 레이아웃(layout) 단계다. 애니메이션 현장의 그림콘티처럼 **그림(화면)이 먼저**이고, 대사는 쓰지 않는다. 내레이션은 다음 단계에서 `write-narration`이 콘티를 보고 쓴다.
+
+## 시작 전
+
+- 에피소드 저장소 `uma-episodes`에서 작업한다. 루트의 `docs/cut-format.md`가 있으면 **반드시 먼저 읽는다.** 이 스킬의 요약보다 그 문서가 우선한다.
+- `episodes/<슬러그>/episode.yaml`이 있어야 한다. 없으면 `plan-episode`를 먼저 하자고 제안한다.
+- 이미 컷 파일이 있으면 덮어쓰지 않는다. 고치거나 끼워 넣는다.
+
+## 컷 나누기
+
+- 컷 하나 = 화면 전환 없이 한 가지를 보여 주는 단위. 대략 4~20초.
+- 한 컷에 전달할 것은 하나다. 둘이면 나눈다.
+- 섹션(`episode.yaml`의 `sections`)마다 컷을 배정한다. 모든 섹션에 컷이 하나 이상 있어야 한다.
+- 예상 길이 합이 `target_minutes`의 80~110%가 되게 한다. 콘티 단계의 예상 길이는 대사가 없으므로 "이 화면을 이해하는 데 필요한 시간"으로 잡는다.
+- 번호는 10 단위(10, 20, 30 …), 파일 이름은 `c010.md`. 사이에 넣을 때는 빈 번호(15)를 쓴다.
+
+## 컷마다 쓸 것
+
+`## 화면`: 시청자가 보는 것을 **움직임 순서대로** 쓴다. "설명한다", "보여 준다" 대신 화면에 무엇이 나타나고 어떻게 변하는지 쓴다.
+`## 의도`: 이 컷이 전달할 것 한두 문장.
+`## 레이아웃`: 구도(무엇이 어디에, 크기), 카메라(고정/줌/패닝), 들어오고 나가는 전환. 1920×1080 화면 기준으로 왼쪽/가운데/오른쪽, 위/아래 정도로 충분하다.
+`## 내레이션`: 비워 둔다.
+`## 메모`: 사실 확인이 필요한 것, 데모 의존성.
+
+도구(`tool`)는 장면마다 고른다.
+
+| 장면 | tool |
+|---|---|
+| 알고리즘, 자료구조, 수학, 시간 축 그래프 | `manim` |
+| 네트워크 흐름, 코드 하이라이트, 터미널, UI | `remotion` |
+| 인프라 구성도 | `diagram` |
+| 브라우저 시뮬레이션 녹화 | `sim` |
+| 패킷 캡처, 실제 터미널 녹화 | `capture` |
+| 기존 영상 | `footage` |
+| 타이틀, 검은 화면 | `none` |
+
+## 컷 파일 형식 (요약)
+
+```markdown
+---
+cut: 10
+section: hook
+title: 빨라지는 옛날 게임
+tool: manim
+seconds:
+  estimate: 8
+  actual: null
+status:
+  storyboard: done
+  layout: done
+  narration: todo
+  recording: todo
+  key: todo
+  render: todo
+---
+
+## 화면
+…
+
+## 의도
+…
+
+## 레이아웃
+…
+
+## 내레이션
+
+## 메모
+```
+
+`status` 값은 `todo | wip | review | done | retake`. 이 스킬은 `storyboard`와 `layout`만 바꾼다. 사용자 확인 전이면 `review`, 확인을 받았으면 `done`으로 둔다.
+
+## 끝나면
+
+1. 저장소에 `pnpm board check`가 있으면 돌려서 오류를 고친다.
+2. 사용자에게 컷 목록(번호, 제목, 도구, 예상 초)과 예상 총 길이를 표로 보여 준다. 스튜디오 프로그램(`pnpm board`)의 콘티 보기에서 확인할 수 있다고 알린다.
+3. 다음 단계는 `write-narration`이라고 알린다.
